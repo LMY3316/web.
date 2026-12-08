@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>僑光交易學院 | 讓學員長久存活在股市的實戰殿堂</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Noto Sans TC"', 'sans-serif'] },
+          colors: {
+            navy: { 800: '#0f172a', 900: '#0b1120', 950: '#060a12' },
+            gold: { 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-navy-950 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
+  <header class="fixed top-0 left-0 w-full z-50 bg-navy-900/90 backdrop-blur-md border-b border-slate-800 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-gold-600 to-gold-400 flex items-center justify-center text-navy-950 text-xl font-black shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <div>
+          <span class="text-xl font-black tracking-wider text-white">僑光交易學院</span>
+          <span class="block text-xs text-gold-400 font-medium tracking-widest uppercase">Chiaokuang Trader Academy</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#about" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">學院理念</a>
+        <a href="#courses" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">課程體系</a>
+        <a href="#calculator" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">方案試算</a>
+        <a href="#quiz" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">分級測驗</a>
+        <a href="#faq" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">學員規範</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-4">
+        <a href="#contact" class="px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-bold text-sm shadow-md hover:shadow-gold-500/25 hover:brightness-110 active:scale-95 transition-all">立即諮詢</a>
+      </div>
+      <button id="mobileMenuBtn" class="md:hidden text-2xl text-slate-300 hover:text-gold-400 focus:outline-none p-2" aria-label="打開選單" aria-expanded="false" aria-controls="mobileMenu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-900 border-b border-slate-800 px-6 py-6 space-y-4">
+      <a href="#about" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-gold-400">學院理念</a>
+      <a href="#courses" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-gold-400">課程體系與定價</a>
+      <a href="#calculator" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-gold-400">方案試算</a>
+      <a href="#quiz" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-gold-400">新手分級評估</a>
+      <a href="#faq" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-gold-400">課堂紀律與 FAQ</a>
+      <a href="#contact" class="mobile-nav-link block text-center py-3 rounded-lg bg-gold-500 text-navy-950 font-bold">立即諮詢學員席次</a>
+    </div>
+  </header>
+
+  <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-gold-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold-500/30 bg-gold-500/10 text-gold-400 text-xs sm:text-sm font-semibold">
+            <i class="fa-solid fa-shield-halved"></i> 實戰操盤手領軍 ‧ 專為投資族打造
+          </div>
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight">
+            不追求一夜致富<br>
+            唯一的堅持是：<span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 via-amber-300 to-gold-500">讓你在股市長久存活</span>
+          </h1>
+          <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            由一群歷經多空淬鍊的現役交易員創立。拒絕紙上談兵，從基礎風控、實戰盤勢到高階心法，以嚴謹紀律陪伴每一位學員走過市場風浪。
+          </p>
+          <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#courses" class="px-8 py-4 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-bold text-base shadow-xl shadow-gold-500/20 hover:brightness-110 transition-all text-center">查看四階課程體系</a>
+            <a href="#quiz" class="px-8 py-4 rounded-xl border border-slate-700 bg-navy-900/60 hover:bg-slate-800 text-slate-200 font-semibold text-base transition-all text-center">測驗適合我的課程</a>
+          </div>
+          <div class="pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 text-center">
+            <div><p class="text-2xl sm:text-3xl font-black text-gold-400">100%</p><p class="text-xs text-slate-400 mt-1">現役操盤導師</p></div>
+            <div><p class="text-2xl sm:text-3xl font-black text-white">4 階段</p><p class="text-xs text-slate-400 mt-1">階梯式實戰進階</p></div>
+            <div><p class="text-2xl sm:text-3xl font-black text-gold-400">嚴格</p><p class="text-xs text-slate-400 mt-1">落實課後習題訓練</p></div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-800 shadow-2xl group">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80" alt="多螢幕交易室實盤操盤" class="w-full h-[420px] object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-navy-900/90 backdrop-blur-md border border-slate-700/80">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div><h4 class="text-sm font-bold text-white">實戰專屬操盤室實作</h4><p class="text-xs text-slate-400">台中實體基地 ‧ 建立無可動搖的紀律體系</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 bg-navy-900/60 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-gold-400 font-bold mb-2">Philosophy &amp; Founder</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">由一群交易員老師創立的嚴謹殿堂</h3>
+        <p class="text-slate-400 mt-4 leading-relaxed">市場從不缺賺錢的故事，缺的是能十次、二十年依然留在場內的贏家。<br>我們不教你虛浮的預測，只傳授禁得起震盪的交易邏輯與資金防護牆。</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-navy-800/50 border border-slate-800 hover:border-gold-500/40 transition-all duration-300">
+          <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 text-2xl flex items-center justify-center mb-6"><i class="fa-solid fa-users"></i></div>
+          <h4 class="text-xl font-bold text-white mb-3">現役操盤手親授</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">導師群皆為每日在市場第一線下單的操盤手，教導真正具備實效的盤勢觀察法與行情轉折訊號。</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-navy-800/50 border border-slate-800 hover:border-gold-500/40 transition-all duration-300">
+          <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 text-2xl flex items-center justify-center mb-6"><i class="fa-solid fa-shield-virus"></i></div>
+          <h4 class="text-xl font-bold text-white mb-3">存活優先的風控體系</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">所有課程的核心貫徹「先求不傷本，再求獲利」。學習量化倉位控制，即便遇上黑天鵝依然全身而退。</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-navy-800/50 border border-slate-800 hover:border-gold-500/40 transition-all duration-300">
+          <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 text-2xl flex items-center justify-center mb-6"><i class="fa-solid fa-book-open-reader"></i></div>
+          <h4 class="text-xl font-bold text-white mb-3">務必完成課後習題</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">嚴格落實覆盤複習規範。每單元均設計扎實的課後練習，唯有將知識轉化為肌肉記憶，才能真正成為贏家。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-gold-400 font-bold mb-2">Curriculum &amp; Pricing</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">清晰透明的階梯式培訓方案</h3>
+        <p class="text-slate-400 mt-4 text-sm sm:text-base">四個層次循序漸進，不哄抬價格，依個人進度自由挑選適合的模組。</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl bg-navy-900 border border-slate-800 p-6 flex flex-col justify-between hover:border-slate-700 transition-all">
+          <div>
+            <div class="flex justify-between items-center mb-4"><span class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-semibold">入門必備</span><span class="text-xs text-slate-500">一套</span></div>
+            <h4 class="text-2xl font-black text-white">初階班</h4>
+            <div class="my-5"><span class="text-3xl font-black text-gold-400">NT$ 800</span><span class="text-xs text-slate-400">/ 一套</span></div>
+            <p class="text-xs text-slate-400 mb-6">適合股市新手，建立正確的交易心態、看盤基礎與基礎損益觀念。</p>
+            <ul class="space-y-3 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 市場運作原理與買賣單機制</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 基礎 K 棒與量價結構解讀</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 入門停損紀律建構</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 初階基礎課後習題</li>
+            </ul>
+          </div>
+          <button onclick="selectCourse(800, '初階班')" class="mt-8 w-full py-2.5 rounded-lg border border-slate-700 hover:border-gold-500 text-sm font-bold text-slate-200 hover:text-gold-400 transition-colors">選擇初階班</button>
+        </div>
+        <div class="rounded-2xl bg-navy-900 border-2 border-gold-500/80 p-6 flex flex-col justify-between shadow-xl shadow-gold-500/10 relative">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold-500 text-navy-950 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">熱門首選</div>
+          <div>
+            <div class="flex justify-between items-center mb-4"><span class="text-xs px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 font-semibold">操盤實戰</span><span class="text-xs text-slate-500">一套</span></div>
+            <h4 class="text-2xl font-black text-white">實戰班</h4>
+            <div class="my-5"><span class="text-3xl font-black text-gold-400">NT$ 1,600</span><span class="text-xs text-slate-400">/ 一套</span></div>
+            <p class="text-xs text-slate-400 mb-6">針對已在場內交易的學員，精準掌握盤中進出場依據與動能策略。</p>
+            <ul class="space-y-3 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 主力動向與籌碼盤面觀察</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 關鍵突破與回測進場法則</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 日內盤勢節奏掌握</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 實戰覆盤習題演練</li>
+            </ul>
+          </div>
+          <button onclick="selectCourse(1600, '實戰班')" class="mt-8 w-full py-2.5 rounded-lg bg-gold-500 text-navy-950 text-sm font-black hover:brightness-110 transition-all">選擇實戰班</button>
+        </div>
+        <div class="rounded-2xl bg-navy-900 border border-slate-800 p-6 flex flex-col justify-between hover:border-slate-700 transition-all">
+          <div>
+            <div class="flex justify-between items-center mb-4"><span class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-semibold">深造進階</span><span class="text-xs text-slate-500">一套</span></div>
+            <h4 class="text-2xl font-black text-white">進階班</h4>
+            <div class="my-5"><span class="text-3xl font-black text-gold-400">NT$ 3,200</span><span class="text-xs text-slate-400">/ 一套</span></div>
+            <p class="text-xs text-slate-400 mb-6">深研資金管理公式與多空雙向布局，建立可長期複製的獲利模型。</p>
+            <ul class="space-y-3 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 期望值計算與凱利公式運用</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 波動率濾網與部位動態調整</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 多空轉折對沖策略</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 系統化進階課後作業</li>
+            </ul>
+          </div>
+          <button onclick="selectCourse(3200, '進階班')" class="mt-8 w-full py-2.5 rounded-lg border border-slate-700 hover:border-gold-500 text-sm font-bold text-slate-200 hover:text-gold-400 transition-colors">選擇進階班</button>
+        </div>
+        <div class="rounded-2xl bg-navy-900 border border-slate-800 p-6 flex flex-col justify-between hover:border-slate-700 transition-all">
+          <div>
+            <div class="flex justify-between items-center mb-4"><span class="text-xs px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 font-semibold">操盤頂峰</span><span class="text-xs text-slate-500">一套</span></div>
+            <h4 class="text-2xl font-black text-white">高階班</h4>
+            <div class="my-5"><span class="text-3xl font-black text-gold-400">NT$ 6,400</span><span class="text-xs text-slate-400">/ 一套</span></div>
+            <p class="text-xs text-slate-400 mb-6">全職交易員必備的心態心法與大資金風控管理，養成無畏的操盤底蘊。</p>
+            <ul class="space-y-3 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 交易心理學與連續虧損處置</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 資金配置與跨市場資產配置</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 專屬導師一對一交易健檢</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> 高階實務情境習題</li>
+            </ul>
+          </div>
+          <button onclick="selectCourse(6400, '高階班')" class="mt-8 w-full py-2.5 rounded-lg border border-slate-700 hover:border-gold-500 text-sm font-bold text-slate-200 hover:text-gold-400 transition-colors">選擇高階班</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator" class="py-20 bg-navy-900/40 border-y border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-10 shadow-2xl">
+        <div class="text-center mb-8">
+          <span class="text-xs text-gold-400 font-bold uppercase tracking-wider">Interactive Tool</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-white mt-1">課程組合與預算試算</h3>
+          <p class="text-slate-400 text-xs sm:text-sm mt-2">勾選你想修習的方案，系統將自動為您整合計算費用：</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+          <label class="flex items-center justify-between p-4 rounded-xl bg-navy-950 border border-slate-800 cursor-pointer hover:border-gold-500/50 transition-colors">
+            <div class="flex items-center gap-3"><input type="checkbox" value="800" data-name="初階班" class="course-checkbox w-5 h-5 accent-gold-500 rounded"><div><div class="font-bold text-white text-sm">初階班 (800元)</div><div class="text-xs text-slate-400">建立市場入門架構</div></div></div><span class="text-gold-400 font-semibold text-sm">NT$ 800</span>
+          </label>
+          <label class="flex items-center justify-between p-4 rounded-xl bg-navy-950 border border-slate-800 cursor-pointer hover:border-gold-500/50 transition-colors">
+            <div class="flex items-center gap-3"><input type="checkbox" value="1600" data-name="實戰班" class="course-checkbox w-5 h-5 accent-gold-500 rounded"><div><div class="font-bold text-white text-sm">實戰班 (1,600元)</div><div class="text-xs text-slate-400">盤勢動能與進出場</div></div></div><span class="text-gold-400 font-semibold text-sm">NT$ 1,600</span>
+          </label>
+          <label class="flex items-center justify-between p-4 rounded-xl bg-navy-950 border border-slate-800 cursor-pointer hover:border-gold-500/50 transition-colors">
+            <div class="flex items-center gap-3"><input type="checkbox" value="3200" data-name="進階班" class="course-checkbox w-5 h-5 accent-gold-500 rounded"><div><div class="font-bold text-white text-sm">進階班 (3,200元)</div><div class="text-xs text-slate-400">部位風控與多空轉折</div></div></div><span class="text-gold-400 font-semibold text-sm">NT$ 3,200</span>
+          </label>
+          <label class="flex items-center justify-between p-4 rounded-xl bg-navy-950 border border-slate-800 cursor-pointer hover:border-gold-500/50 transition-colors">
+            <div class="flex items-center gap-3"><input type="checkbox" value="6400" data-name="高階班" class="course-checkbox w-5 h-5 accent-gold-500 rounded"><div><div class="font-bold text-white text-sm">高階班 (6,400元)</div><div class="text-xs text-slate-400">大資金心態與終極操盤</div></div></div><span class="text-gold-400 font-semibold text-sm">NT$ 6,400</span>
+          </label>
+        </div>
+        <div class="p-6 rounded-xl bg-navy-950 border border-slate-800/80 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <div><span class="text-xs text-slate-400">已選課程：</span><span id="selectedCoursesList" class="text-xs font-semibold text-gold-400 ml-1">尚未選擇</span></div>
+          <div class="text-right"><span class="text-xs text-slate-400 block sm:inline">投資金額總計：</span><span id="totalPrice" class="text-3xl font-black text-white">NT$ 0</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" class="py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-xs uppercase tracking-widest text-gold-400 font-bold mb-2">Self Assessment</h2>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-white">我適合哪一階段的課程？</h3>
+        <p class="text-slate-400 text-xs sm:text-sm mt-2">請回答以下關鍵問題，系統為您推薦最適起點：</p>
+      </div>
+      <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+        <div>
+          <label for="quizExp" class="block text-sm font-bold text-white mb-2">1. 您的台股交易經驗有多長？</label>
+          <select id="quizExp" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:border-gold-500">
+            <option value="beginner">不到半年或剛開戶（尚未建立穩定進出場概念）</option>
+            <option value="trader">半年至 2 年（有頻繁交易，但常小賺大賠）</option>
+            <option value="advanced">2 年至 5 年（有基礎獲利能力，尋求嚴格風控與穩定報酬）</option>
+            <option value="pro">5 年以上或全職打算（追求心理心法與大部位管理）</option>
+          </select>
+        </div>
+        <div>
+          <label for="quizProblem" class="block text-sm font-bold text-white mb-2">2. 您目前在交易上遇到最大的瓶頸是？</label>
+          <select id="quizProblem" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:border-gold-500">
+            <option value="rules">看不懂盤面趨勢，不知道何時該買該賣</option>
+            <option value="timing">知道停損很重要，但盤中下不了手砍單</option>
+            <option value="risk">容易被洗盤洗出場，賺錢抱不住、虧損套牢</option>
+            <option value="psychology">資金擴大後心態無法承受波動，夜夜難眠</option>
+          </select>
+        </div>
+        <button onclick="calculateRecommendation()" class="w-full py-3.5 rounded-xl bg-gold-500 text-navy-950 font-black text-sm hover:brightness-110 active:scale-95 transition-all">開始分析推薦課程</button>
+        <div id="quizResult" class="hidden mt-6 p-5 rounded-xl bg-navy-950 border border-gold-500/50" aria-live="polite">
+          <div class="flex items-center gap-3"><i class="fa-solid fa-compass text-gold-400 text-2xl"></i><div><h5 class="font-bold text-white text-base">為您推薦：<span id="recommendTitle" class="text-gold-400"></span></h5><p id="recommendDesc" class="text-xs text-slate-300 mt-1 leading-relaxed"></p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="py-20 bg-navy-900/50 border-t border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-14"><h2 class="text-xs uppercase tracking-widest text-gold-400 font-bold mb-2">Rules &amp; Classroom</h2><h3 class="text-2xl sm:text-3xl font-extrabold text-white">課堂規範與常見問題</h3></div>
+      <div class="space-y-4">
+        <div class="border border-gold-500/40 rounded-xl overflow-hidden bg-navy-950">
+          <button class="faq-toggle w-full p-5 text-left font-bold text-white flex justify-between items-center focus:outline-none" aria-expanded="true">
+            <span class="flex items-center gap-3 text-gold-400"><i class="fa-solid fa-triangle-exclamation"></i>學院對於「課後習題」有什麼硬性規範？</span><i class="fa-solid fa-chevron-down transition-transform duration-300 rotate-180"></i>
+          </button>
+          <div class="faq-content px-5 pb-5 text-slate-300 text-sm leading-relaxed border-t border-slate-800/80 pt-3"><strong>「有課後習題，務必完成」是本院無可退讓的紀律。</strong> 交易不是看幾本講義就能學會的學問，每週導師所指派之實戰覆盤習題，皆是磨練盤感與鍛鍊停損反射的核心環節，請所有學員務必遵守並完成。</div>
+        </div>
+        <div class="border border-slate-800 rounded-xl overflow-hidden bg-navy-950">
+          <button class="faq-toggle w-full p-5 text-left font-bold text-white flex justify-between items-center focus:outline-none" aria-expanded="false"><span>如果完全沒有股市基礎，可以直接上實戰班嗎？</span><i class="fa-solid fa-chevron-down transition-transform duration-300"></i></button>
+          <div class="faq-content hidden px-5 pb-5 text-slate-300 text-sm leading-relaxed border-t border-slate-800 pt-3">強烈建議先完成<strong>初階班（800元）</strong>打底。實戰班著重盤中實況與快速進出場判讀，若無扎實的基本單與量價基礎，學習成效將大打折扣。</div>
+        </div>
+        <div class="border border-slate-800 rounded-xl overflow-hidden bg-navy-950">
+          <button class="faq-toggle w-full p-5 text-left font-bold text-white flex justify-between items-center focus:outline-none" aria-expanded="false"><span>實體基地在哪裡？可以實地參訪嗎？</span><i class="fa-solid fa-chevron-down transition-transform duration-300"></i></button>
+          <div class="faq-content hidden px-5 pb-5 text-slate-300 text-sm leading-relaxed border-t border-slate-800 pt-3">本院實體教室位於<strong>台中市西屯區沙士路9段32號</strong>（示意資料）。實體操盤環境皆提供標準多螢幕工作站與專業行情數據源，參訪前請先透過下方表單提前預約登記。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 relative">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-gradient-to-br from-navy-900 to-navy-950 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <div class="space-y-6">
+            <h3 class="text-2xl sm:text-3xl font-black text-white">開啟您的長久存活之道</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">填寫下方預約諮詢表單，我們的專業教學顧問將在 24 小時內與您聯繫，協助安排試聽或分階諮詢。</p>
+            <div class="space-y-3 pt-4 text-xs sm:text-sm text-slate-300">
+              <div class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-gold-400 w-5"></i><span>台中市西屯區沙士路9段32號（示意資料）</span></div>
+              <div class="flex items-center gap-3"><i class="fa-solid fa-phone text-gold-400 w-5"></i><span>(04) 2234-5678（週一至週五 08:30 - 17:30）</span></div>
+              <div class="flex items-center gap-3"><i class="fa-solid fa-envelope text-gold-400 w-5"></i><span>service@chiaokuang.academy</span></div>
+            </div>
+          </div>
+          <form id="contactForm" class="space-y-4">
+            <div><label for="contactName" class="block text-xs font-semibold text-slate-300 mb-1">您的姓名</label><input id="contactName" name="name" type="text" required autocomplete="name" placeholder="例如：陳大明" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-sm text-slate-100 focus:outline-none focus:border-gold-500"></div>
+            <div><label for="contactPhone" class="block text-xs font-semibold text-slate-300 mb-1">聯絡電話</label><input id="contactPhone" name="phone" type="tel" required autocomplete="tel" placeholder="0912-345-678" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-sm text-slate-100 focus:outline-none focus:border-gold-500"></div>
+            <div><label for="contactCourse" class="block text-xs font-semibold text-slate-300 mb-1">感興趣的方案</label><select id="contactCourse" name="course" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-sm text-slate-100 focus:outline-none focus:border-gold-500"><option>初階班 (NT$ 800)</option><option>實戰班 (NT$ 1,600)</option><option>進階班 (NT$ 3,200)</option><option>高階班 (NT$ 6,400)</option><option>全系列完整修習</option></select></div>
+            <button type="submit" class="w-full py-3.5 rounded-lg bg-gold-500 text-navy-950 font-black text-sm hover:brightness-110 active:scale-95 transition-all shadow-lg shadow-gold-500/20">確認送出諮詢申請</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 bg-navy-950 border-t border-slate-900 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4"><p>© 2026 僑光交易學院 (Chiaokuang Trader Academy). 投資具風險，學員應自負決策責任。</p><p class="mt-1">嚴格要求風控 ‧ 務必完成課後習題 ‧ 讓學員長久存活在股市</p></div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden', isExpanded);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    const checkboxes = document.querySelectorAll('.course-checkbox');
+    const totalPriceEl = document.getElementById('totalPrice');
+    const selectedCoursesListEl = document.getElementById('selectedCoursesList');
+
+    function updateCalculator() {
+      let sum = 0;
+      const names = [];
+      checkboxes.forEach((checkbox) => {
+        if (checkbox.checked) {
+          sum += Number(checkbox.value);
+          names.push(checkbox.dataset.name);
+        }
+      });
+      totalPriceEl.textContent = `NT$ ${sum.toLocaleString()}`;
+      selectedCoursesListEl.textContent = names.length > 0 ? names.join('、') : '尚未選擇';
+    }
+
+    checkboxes.forEach((checkbox) => checkbox.addEventListener('change', updateCalculator));
+
+    function selectCourse(price, name) {
+      const checkbox = Array.from(checkboxes).find((item) => item.dataset.name === name && Number(item.value) === price);
+      if (!checkbox) {
+        throw new Error(`找不到課程方案：${name}`);
+      }
+      checkbox.checked = true;
+      updateCalculator();
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function calculateRecommendation() {
+      const exp = document.getElementById('quizExp').value;
+      const prob = document.getElementById('quizProblem').value;
+      const resultBox = document.getElementById('quizResult');
+      const titleEl = document.getElementById('recommendTitle');
+      const descEl = document.getElementById('recommendDesc');
+      let recTitle = '';
+      let recDesc = '';
+
+      if (exp === 'beginner' || prob === 'rules') {
+        recTitle = '初階班（一套 NT$ 800）';
+        recDesc = '您目前的首要任務是建立扎實的基礎架構與風控習慣，請從初階班開始，徹底建立看盤原則與單筆停損底線。';
+      } else if (exp === 'trader' || prob === 'timing') {
+        recTitle = '實戰班（一套 NT$ 1,600）';
+        recDesc = '您已具備基本看盤認知，目前的核心在於盤勢節奏判讀與嚴格執行停損。實戰班的覆盤習題將直接帶您突破瓶頸。';
+      } else if (exp === 'advanced' || prob === 'risk') {
+        recTitle = '進階班（一套 NT$ 3,200）';
+        recDesc = '適合追求系統化獲利的投資者。您需要建立部位動態調節與多空對沖機制，把隨機的運氣轉化為可複製的期望值。';
+      } else {
+        recTitle = '高階班（一套 NT$ 6,400）';
+        recDesc = '邁向專職操盤的終極關卡。深入大資金心理素質與資產配置，鍛鍊無論市場多空皆能臨危不亂的沉穩心法。';
+      }
+
+      titleEl.textContent = recTitle;
+      descEl.textContent = recDesc;
+      resultBox.classList.remove('hidden');
+    }
+
+    document.querySelectorAll('.faq-toggle').forEach((button) => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', String(!isExpanded));
+        content.classList.toggle('hidden', isExpanded);
+        const icon = button.querySelector('.fa-chevron-down');
+        if (icon) {
+          icon.classList.toggle('rotate-180', !isExpanded);
+        }
+      });
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (event) => {
+      event.preventDefault();
+      alert('感謝您的登記諮詢！僑光交易學院顧問將盡快與您聯繫。請記得保持電話暢通！');
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
